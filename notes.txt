@@ -1,0 +1,3 @@
+Python automates reports.
+C# builds .NET desktop applications.
+Ollama runs supported LLMs locally.
